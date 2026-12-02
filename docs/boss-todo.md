@@ -4,7 +4,7 @@ Claude reminds Razal about these every day at 10:00 Dubai until each is ticked, 
 
 ## Quick (2 to 5 minutes each)
 - [ ] GoodFirms sign in (razal@adsncodes.com) in Chrome, so Claude switches "agency" to "company": https://myaccount.goodfirms.co/users/login
-- [ ] Clutch sign in (razal@adsncodes.com): https://clutch.co/user/login
+- [ ] Clutch sign in (razal@adsncodes.com): https://clutch.co (top right "Sign In")
 - [ ] LinkCentre sign in (razal@adsncodes.com): https://secure.linkcentre.com
 - [ ] Agency Spotter: sign up with adsncodesofficial@gmail.com and set a password (Continue with Email): https://www.agencyspotter.com/signup
 - [ ] Qwoted: sign up, "I'm Looking to Earn Media", "I plan to pitch myself": https://app.qwoted.com/users/sign_up
