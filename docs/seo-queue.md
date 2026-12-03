@@ -7,7 +7,7 @@ Rules: CLAUDE.md content rules, facts researched and cited in `sources`, no pric
 - [x] 2026-11-24 insights-tourism-marketing-dubai-tour-operators: Tourism marketing in Dubai: how tour operators and travel companies win bookings. Query "tourism marketing agency (dubai)" pos 19 to 26. Money page: hotel-marketing-agency-dubai.
 - [x] 2026-11-26 insights-ghost-mannequin-photography-dubai: Ghost mannequin photography in Dubai: what it is and when ecommerce brands need it. Query "ghost mannequin photography in dubai" pos 11. Money page: product-photography-dubai.
 - [x] 2026-12-01 insights-ppc-management-abu-dhabi: PPC management in Abu Dhabi: what a good agency does each month. Query "ppc management abu dhabi" 65 impressions pos 29. Money page: ppc-agency-abu-dhabi.
-- [ ] Instagram ads in Abu Dhabi: targeting, creative and what drives cost. Query "instagram ads abu dhabi" pos 26. Money page: instagram-marketing-agency-dubai and social-media-agency-abu-dhabi.
+- [x] 2026-12-03 insights-instagram-ads-abu-dhabi: Instagram ads in Abu Dhabi: targeting, creative and what drives cost. Query "instagram ads abu dhabi" pos 26. Money page: instagram-marketing-agency-dubai and social-media-agency-abu-dhabi.
 - [ ] Shopify vs WooCommerce for UAE online stores. Money page: ecommerce-website-development-dubai.
 - [ ] Payment gateways for online stores in the UAE: how to choose. Money page: ecommerce-website-development-dubai.
 - [ ] Google Ads for clinics in Dubai: what works within the rules. Money page: healthcare-marketing-agency-dubai; link insights-clinic-advertising-rules-uae.
