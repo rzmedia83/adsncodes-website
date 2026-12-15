@@ -9,7 +9,7 @@ Rules: CLAUDE.md content rules, facts researched and cited in `sources`, no pric
 - [x] 2026-12-01 insights-ppc-management-abu-dhabi: PPC management in Abu Dhabi: what a good agency does each month. Query "ppc management abu dhabi" 65 impressions pos 29. Money page: ppc-agency-abu-dhabi.
 - [x] 2026-12-03 insights-instagram-ads-abu-dhabi: Instagram ads in Abu Dhabi: targeting, creative and what drives cost. Query "instagram ads abu dhabi" pos 26. Money page: instagram-marketing-agency-dubai and social-media-agency-abu-dhabi.
 - [x] 2026-12-08 insights-shopify-vs-woocommerce-uae: Shopify vs WooCommerce for UAE online stores. Money page: ecommerce-website-development-dubai.
-- [ ] Payment gateways for online stores in the UAE: how to choose. Money page: ecommerce-website-development-dubai.
+- [x] 2026-12-15 insights-payment-gateways-uae-online-stores: Payment gateways for online stores in the UAE: how to choose. Money page: ecommerce-website-development-dubai.
 - [ ] Google Ads for clinics in Dubai: what works within the rules. Money page: healthcare-marketing-agency-dubai; link insights-clinic-advertising-rules-uae.
 - [ ] How clinics in Dubai can get more Google reviews (within the rules). Money page: healthcare-marketing-agency-dubai.
 - [ ] Workflow automation for small businesses in the UAE: where to start. Query "workflow agency" pos 5 to 7. Money page: workflow-automation-dubai.
