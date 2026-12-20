@@ -31,7 +31,7 @@ dict(AD, slug='ppc-agency-abu-dhabi', nav='PPC in Abu Dhabi', short='PPC in Abu 
   results=True,
   process=[('Audit','We review your market in Abu Dhabi, your competitors and any past campaigns, and set up tracking before spending anything.'),('Build','Campaigns by area and language, keywords, negative keywords, ads and landing pages, approved by you before launch.'),('Optimise','Weekly search term reviews, bid and budget changes between areas, and new ad tests.'),('Report','A monthly report on leads, cost per lead and sales for each area, with the plan for next month.')],
   area_h='PPC for every part of Abu Dhabi',
-  faq=[("Do you run Google Ads for Abu Dhabi businesses?","Yes. We manage PPC for businesses across Abu Dhabi and Al Ain. Strategy calls and reporting run online, and we meet in person in Abu Dhabi when it helps."),
+  faq=[("Do you run Google Ads for Abu Dhabi businesses?","Yes. We manage PPC for businesses across Abu Dhabi and Al Ain. Strategy calls and reporting run online, and meetings in person are at our Dubai office."),
        ("Should Abu Dhabi and Al Ain have separate campaigns?","Usually yes. Al Ain has different search habits, competitors and costs, so a shared campaign tends to spend most of the budget on the island and starve Al Ain. Separate campaigns keep both under control."),
        ("Do we need Arabic ads in Abu Dhabi?","For most consumer and government facing businesses, yes. A good share of Abu Dhabi searches happen in Arabic, and Arabic ads often face less competition than English ones."),
        ("How quickly will Google Ads bring leads in Abu Dhabi?","Search ads can bring enquiries in the first week. The first month is about learning which keywords, areas and ads convert, then budget moves toward them."),
@@ -130,7 +130,7 @@ dict(AD, slug='web-design-abu-dhabi', nav='Web design in Abu Dhabi', short='Web 
        ("Do you build Arabic websites?","Yes. We build bilingual Arabic and English sites with proper right to left layouts, Arabic fonts and content written for Arabic readers."),
        ("Will the website work well on phones?","Yes. Most Abu Dhabi visitors arrive on a phone, so we design for phones first and test on real devices before launch."),
        ("Can you redesign our site without losing Google rankings?","Yes. We map your existing pages, keep or redirect every URL that ranks, and check indexing after launch."),
-       ("Do you work with businesses in Abu Dhabi from Dubai?","Yes. Our office is in Dubai at B Hive, BurJuman. Workshops and reviews can happen in Abu Dhabi, and the rest runs online.")],
+       ("Do you work with businesses in Abu Dhabi from Dubai?","Yes. Our office is in Dubai at B Hive, BurJuman. Workshops and reviews run online, or in person at our Dubai office.")],
   related=['app-development-abu-dhabi','seo-agency-abu-dhabi','web-development-dubai'],
 ),
 
@@ -185,9 +185,9 @@ dict(SH, slug='web-design-sharjah', nav='Web design in Sharjah', short='Web desi
         ('Website redesign','A faster, clearer site that keeps the rankings you already have.'),
         ('Hosting and care','Updates, backups, security and small changes handled every month.')],
   work=WEB_WORK, results=False,
-  process=[('Brief','A meeting in Sharjah or online to agree your goals, pages, scope and timeline.'),('Design','Layouts in Arabic and English for desktop and phone, approved before the build.'),('Build','A fast site with forms, WhatsApp, tracking and local SEO set up.'),('Launch and care','Testing on real devices, launch, then monthly care and improvements.')],
+  process=[('Brief','A call, or a meeting at our Dubai office, to agree your goals, pages, scope and timeline.'),('Design','Layouts in Arabic and English for desktop and phone, approved before the build.'),('Build','A fast site with forms, WhatsApp, tracking and local SEO set up.'),('Launch and care','Testing on real devices, launch, then monthly care and improvements.')],
   area_h='Websites for businesses across Sharjah',
-  faq=[("Can you meet us in Sharjah?","Yes. Sharjah is about twenty minutes from our office at BurJuman, so briefing meetings and reviews in person are easy to arrange."),
+  faq=[("Can you meet us in Sharjah?","Sharjah is about twenty minutes from our office at BurJuman. Briefs and reviews run online, and you are welcome to meet us at our Dubai office."),
        ("How long does a website take?","A business website usually takes three to six weeks from brief to launch. Online stores and custom features take longer, and we agree the timeline first."),
        ("Do you build e-commerce sites for Sharjah businesses?","Yes. We build online stores with UAE payment gateways and delivery options, and can connect WhatsApp ordering for customers who prefer to chat."),
        ("Can you help the website bring leads, not just look good?","Yes. We set up local SEO and tracking with every site, and can run [lead generation campaigns](lead-generation-agency-dubai.html) for Sharjah that send people to it."),
@@ -197,10 +197,10 @@ dict(SH, slug='web-design-sharjah', nav='Web design in Sharjah', short='Web desi
 ]
 
 AREA_NOTE.update({
- 'ppc-agency-abu-dhabi': 'We plan campaigns from our Dubai office and meet in Abu Dhabi when it helps. Al Ain, Al Dhafra and the island each get their own budget.',
+ 'ppc-agency-abu-dhabi': 'We plan campaigns from our Dubai office and work with Abu Dhabi clients online. Al Ain, Al Dhafra and the island each get their own budget.',
  'seo-agency-abu-dhabi': 'Local search works city by city, so Abu Dhabi, Al Ain and every other emirate you serve get their own pages and profiles.',
  'social-media-agency-abu-dhabi': 'Shoots happen on site anywhere in Abu Dhabi. Planning, editing and reporting run from our Dubai office at B Hive, BurJuman.',
- 'web-design-abu-dhabi': 'Workshops and reviews can happen in Abu Dhabi. Design and build run online from our Dubai office at B Hive, BurJuman.',
+ 'web-design-abu-dhabi': 'Design, build and reviews run online from our Dubai office at B Hive, BurJuman.',
  'app-development-abu-dhabi': 'Discovery workshops can happen in Abu Dhabi. Sprints, demos and support run online from our Dubai office.',
- 'web-design-sharjah': 'Sharjah is twenty minutes from our BurJuman office, so we meet in person for briefs, reviews and launch.',
+ 'web-design-sharjah': 'Sharjah is twenty minutes from our BurJuman office. Briefs, reviews and launch run online, or at our Dubai office if you prefer.',
 })

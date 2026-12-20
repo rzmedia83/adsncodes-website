@@ -14,7 +14,7 @@ PROCESS = {
  'app-development-dubai': [('Scope','Features, users and what version one really needs.'),('Prototype','Clickable screens you can test before code.'),('Build','Development in short cycles with regular demos.'),('Support','Store release, monitoring and updates after launch.')],
 }
 AREA_NOTE = {
- 'digital-marketing-dubai':'Campaigns run for clients in every emirate. We meet in person in Dubai and Sharjah, and everywhere else on a call.',
+ 'digital-marketing-dubai':'Campaigns run for clients in every emirate. We meet in person in Dubai, and work with clients in every other emirate on a call.',
  'seo-agency-dubai':'Local search works city by city, so we build pages and profiles for each emirate you serve.',
  'branding-agency-dubai':'Workshops happen at our BurJuman office or yours. The rest runs online, wherever you are in the UAE.',
  'personal-branding-dubai':'Filming days are arranged at your office, clinic or a location that suits you, anywhere in the UAE.',

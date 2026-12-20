@@ -100,7 +100,7 @@ for _x in _IND: BYSLUG[_x['slug']] = dict(short=_x['short'])
 # drop links to pages that are scheduled but not live yet
 for _x in list(SERVICES) + list(_IND):
     if 'related' in _x: _x['related'] = [r for r in _x['related'] if r in BYSLUG]
-AREAS = '<p class="areas" style="margin-top:26px"><a href="index.html">Dubai</a><a href="digital-marketing-agency-abu-dhabi.html">Abu Dhabi</a><a href="digital-marketing-agency-sharjah.html">Sharjah</a><a href="digital-marketing-agency-ajman.html">Ajman</a><a href="digital-marketing-agency-ras-al-khaimah.html">Ras Al Khaimah</a><a href="digital-marketing-agency-ras-al-khaimah.html">Fujairah</a><a href="digital-marketing-agency-ras-al-khaimah.html">Umm Al Quwain</a></p>'
+AREAS = '<p style="margin-top:22px"><a class="tlink" href="marketing-agency-uae.html">See the areas we serve across the UAE</a></p>'
 ARROW = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 
 READS_MAP = {'influencer-marketing-dubai':[('influencer-campaign-uae-how-it-works','How an influencer campaign works in the UAE'),('uae-advertiser-permit-brands','The UAE Advertiser Permit: what brands must check'),('influencer-vs-ugc-uae','Influencer marketing or UGC?')],
@@ -208,7 +208,7 @@ def service_page(s):
   <ol class="steps" style="margin:0;padding:0;list-style:none">{STEPS}</ol>
 </div></section>
 <section class="sec light"><div class="wrap">
-  <div class="row-head"><span class="lab">Where we work</span><div><h2 class="mid" style="max-width:20ch">{e(s.get('area_h', s['short'] + ' for businesses across the UAE'))}</h2>{AREAS}<p class="dim" style="margin-top:18px">{e(AREA_NOTE.get(s['slug'], 'From our Dubai office at B Hive, BurJuman, we work in person across Dubai and Sharjah and online with businesses in every emirate.'))}</p></div></div>
+  <div class="row-head"><span class="lab">Where we work</span><div><h2 class="mid" style="max-width:20ch">{e(s.get('area_h', s['short'] + ' for businesses across the UAE'))}</h2><p class="dim" style="margin-top:26px">{e(AREA_NOTE.get(s['slug'], 'From our Dubai office at B Hive, BurJuman, we meet clients in person in Dubai and work online with businesses in every other emirate.'))}</p>{AREAS}</div></div>
 </div></section>
 <section class="sec light" style="padding-top:0"><div class="wrap">
   <div class="row-head"><span class="lab">Questions</span><div class="faq faq-list">{faq}</div></div>
@@ -266,7 +266,7 @@ def location_page(L):
 </div></section>
 <section class="sec stone"><div class="wrap">
   <div class="row-head"><span class="lab">How it works</span><div><h2 class="mid" style="max-width:20ch">Working with us from {e('anywhere in the UAE' if L['city'] == 'UAE' else L['city'])}</h2>
-  <ol class="subs how-steps"><li><h3>1. A call, then a plan</h3><p>We start online: your goals, your customers and what is working now. You get a written plan and a fixed quote within a few days.</p></li><li><h3>2. On site when it matters</h3><p>Shoots, workshops and key meetings happen in person{'' if L['city'] == 'UAE' else ' in ' + e(L['city'])}. Everything else runs online so nothing waits on travel.</p></li><li><h3>3. One report a month</h3><p>Leads, cost per lead, rankings and what changes next month, in plain language, with one person to call.</p></li></ol>
+  <ol class="subs how-steps"><li><h3>1. A call, then a plan</h3><p>We start online: your goals, your customers and what is working now. You get a written plan and a fixed quote within a few days.</p></li><li><h3>2. On location for shoots</h3><p>Shoots happen on location{'' if L['city'] == 'UAE' else ' in ' + e(L['city'])}. Meetings run online or at our Dubai office, so nothing waits on travel.</p></li><li><h3>3. One report a month</h3><p>Leads, cost per lead, rankings and what changes next month, in plain language, with one person to call.</p></li></ol>
   <p class="dim" style="margin-top:30px">Areas we cover{'' if L['city'] == 'UAE' else ' in and around ' + e(L['city'])}: {e(', '.join(LOC_AREAS.get(L["slug"], [])))}.</p></div></div>
 </div></section>
 {RESULTS}

@@ -30,7 +30,7 @@ dict(slug='digital-marketing-agency-abu-dhabi', city='Abu Dhabi', short='Marketi
          ("Brand and website", "Brand identity and fast, bilingual ready websites that hold up to a careful buyer."),
          ("Lead handling", "WhatsApp AI and CRM follow up so enquiries are answered in seconds, day or night.")],
   industries="Real estate, clinics and healthcare, hospitality, restaurants, education, B2B and professional services.",
-  faq=[("Do you have an office in Abu Dhabi?", "Our office is in Dubai at B Hive, BurJuman. Strategy calls and reporting run online, and we come to you in Abu Dhabi for shoots, workshops and key meetings."),
+  faq=[("Do you have an office in Abu Dhabi?", "Our office is in Dubai at B Hive, BurJuman. Strategy calls and reporting run online, and we come to you in Abu Dhabi for shoots."),
        ("Do you run lead generation campaigns in Abu Dhabi?", "Yes. We run Meta and Google lead campaigns aimed at Abu Dhabi and Al Ain, with landing pages and instant WhatsApp follow up. See our [lead generation](lead-generation-agency-dubai.html) and [PPC in Abu Dhabi](ppc-agency-abu-dhabi.html) pages for how it works."),
        ("Can you target Al Ain separately?", "Yes. Al Ain behaves very differently from Abu Dhabi island, so we give it its own campaigns, creative and budget."),
        ("How quickly can a campaign start?", "Usually within one to two weeks of signing, once the brief, assets and ad accounts are ready.")]),
@@ -39,7 +39,7 @@ dict(slug='digital-marketing-agency-sharjah', city='Sharjah', short='Marketing a
   title="Digital Marketing Agency in Sharjah | Social Media, SEO & Ads | Ads n' Codes",
   desc="Digital marketing agency for Sharjah businesses: social media management, paid ads, local SEO, branding, photography, video, websites and WhatsApp automation.",
   h1=['Digital marketing agency', 'in Sharjah'],
-  lede="Marketing that fits Sharjah's family focused, value conscious customers. We're twenty minutes away and meet in person.",
+  lede="Marketing that fits Sharjah's family focused, value conscious customers. We're twenty minutes away, at BurJuman in Dubai.",
   intro_h="Sharjah rewards brands that feel local.",
   intro=["Sharjah is a family market. People compare carefully, ask friends and family, and respond to content that respects local culture and values. Loud Dubai style creative often underperforms here. Clear offers, real people and local proof work better.",
          "We plan content and ads for Sharjah's areas, from Al Majaz and Al Nahda to Muwaileh and University City, and handle search so your business shows up when people nearby look for what you sell."],
@@ -49,7 +49,7 @@ dict(slug='digital-marketing-agency-sharjah', city='Sharjah', short='Marketing a
          ("Websites and WhatsApp ordering", "Websites, online stores and WhatsApp systems that turn enquiries into bookings and orders.")],
   industries="Retail, restaurants and cafeterias, clinics, education and training centres, real estate and trading companies.",
   faq=[("Do you do lead generation for Sharjah businesses?", "Yes. We run [lead generation](lead-generation-agency-dubai.html) campaigns aimed at Sharjah areas, with family focused offers in Arabic and English, landing pages and WhatsApp follow up that answers every enquiry in seconds."),
-       ("Can you meet us in Sharjah?", "Yes. Sharjah is close to our Dubai office, so meetings in person and shoots on location are easy to arrange."),
+       ("Can you meet us in Sharjah?", "Sharjah is close to our Dubai office. We work with Sharjah businesses online, you are welcome to meet us at BurJuman, and shoots on location are easy to arrange."),
        ("Do you create content in Arabic?", "Yes. We plan content for the language mix of your audience and produce Arabic and English versions where it helps."),
        ("Is Sharjah advertising different from Dubai?", "Often, yes. Audiences, creative style and content guidelines differ, so we build Sharjah campaigns separately rather than reusing Dubai ones.")]),
 
@@ -99,7 +99,7 @@ AREAS = {
 # Extra local questions (Nov 2026): more unique, useful content for the smaller emirates
 _EXTRA_FAQ = {
  'digital-marketing-agency-ajman': [
-  ("Which areas of Ajman do you cover?", "All of Ajman, including Al Nuaimiya, Al Rashidiya, Al Jurf, the Corniche and Al Zorah, as well as companies licensed in Ajman Free Zone and Ajman NuVentures Centre. Most of the work runs online, and we come to you for shoots, workshops and launches."),
+  ("Which areas of Ajman do you cover?", "All of Ajman, including Al Nuaimiya, Al Rashidiya, Al Jurf, the Corniche and Al Zorah, as well as companies licensed in Ajman Free Zone and Ajman NuVentures Centre. Most of the work runs online, and we come to you for shoots and launch coverage."),
   ("Can you target customers in Sharjah and Dubai from Ajman?", "Yes. Many Ajman businesses sell to customers who live in Sharjah or work in Dubai. We set up separate audiences and ads for each emirate, so you can see which one brings the best customers and spend accordingly."),
  ],
  'digital-marketing-agency-ras-al-khaimah': [

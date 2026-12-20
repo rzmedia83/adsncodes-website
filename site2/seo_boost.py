@@ -90,7 +90,7 @@ FAQ_ADD = {
  # digital marketing agency ajman 720/KD10
  'digital-marketing-agency-ajman': [
   ("Do you work with businesses in Ajman Free Zone?",
-   "Yes. We work with Ajman Free Zone and mainland companies on social media, paid ads, local SEO, websites and e-commerce, with meetings in Ajman or at our Dubai office."),
+   "Yes. We work with Ajman Free Zone and mainland companies on social media, paid ads, local SEO, websites and e-commerce, with meetings online or at our Dubai office."),
  ],
  # marketing agency abu dhabi 880/KD41
  'digital-marketing-agency-abu-dhabi': [
@@ -101,7 +101,7 @@ FAQ_ADD = {
   ("Are you an advertising agency or a digital marketing agency?",
    "Both. We create the advertising, from brand campaigns and video to social and search ads, and run the digital side that turns it into enquiries: targeting, landing pages, tracking and follow up."),
   ("Do you have clients in Abu Dhabi and Al Ain?",
-   "Yes. We plan campaigns and content for Abu Dhabi and Al Ain audiences, shoot on location in the capital and meet clients there, while the team works from our Dubai office."),
+   "Yes. We plan campaigns and content for Abu Dhabi and Al Ain audiences, shoot on location in the capital and work with clients online from our Dubai office."),
  ],
 }
 
