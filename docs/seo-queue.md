@@ -12,7 +12,7 @@ Rules: CLAUDE.md content rules, facts researched and cited in `sources`, no pric
 - [x] 2026-12-15 insights-payment-gateways-uae-online-stores: Payment gateways for online stores in the UAE: how to choose. Money page: ecommerce-website-development-dubai.
 - [x] 2026-12-19 insights-google-ads-for-clinics-dubai (Thu 17 Dec run lost to the usage limit, published as catch up): Google Ads for clinics in Dubai: what works within the rules. Money page: healthcare-marketing-agency-dubai; link insights-clinic-advertising-rules-uae.
 - [x] 2026-12-22 insights-google-reviews-for-clinics-dubai: How clinics in Dubai can get more Google reviews (within the rules). Money page: healthcare-marketing-agency-dubai.
-- [ ] Workflow automation for small businesses in the UAE: where to start. Query "workflow agency" pos 5 to 7. Money page: workflow-automation-dubai.
+- [x] 2026-12-24 insights-workflow-automation-small-business-uae: Workflow automation for small businesses in the UAE: where to start. Query "workflow agency" pos 5 to 7. Money page: workflow-automation-dubai.
 - [ ] Advertising photography in Dubai: briefing a commercial shoot. Queries "advertising photographer", "photography commercial" pos 15 to 26. Money page: photography-dubai.
 
 ## Done
