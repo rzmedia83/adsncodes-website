@@ -246,6 +246,7 @@ def location_page(L):
     svc = ''.join(f'<a href="{x["slug"]}.html">{e(x["short"])}</a>' for x in SERVICES if not x.get('city') and not x.get('sub')) + '<a href="ai-automation.html">AI and automation</a>'
     local = [x for x in SERVICES if x.get('city') == L['city']]
     localnav = (f'<div class="row-head" style="margin:0 0 56px"><span class="lab">In {e(L["city"])}</span><div><h2 class="mid" style="max-width:22ch">Specialist services for {e(L["city"])}</h2><nav class="related" aria-label="{e(L["city"])} services" style="margin-top:28px">' + ''.join(f'<a href="{x["slug"]}.html">{e(x["short"])}</a>' for x in local) + '</nav></div></div>') if local else ''
+    RULES = (f'<section class="sec light" style="padding-top:0"><div class="wrap"><div class="row-head"><span class="lab">Local rules</span><div><h2 class="mid" style="max-width:22ch">{e(L["rules_h"])}</h2><ul class="subs" style="margin-top:28px">' + ''.join(f'<li><h3>{e(a)}</h3><p>{_mdl(e(b))}</p></li>' for a, b in L['rules']) + '</ul></div></div></div></section>\n') if L.get('rules') else ''
     others = ''.join(f'<a href="{o["slug"]}.html">{e(o["city"] if o["city"] != "UAE" else "All of the UAE")}</a>' for o in LOCATIONS if o['slug'] != L['slug'])
     faq = ''.join(f'<div class="qa"><button type="button" aria-expanded="{"true" if i == 0 else "false"}" aria-controls="f{i}" id="fq{i}">{e(q)}<span class="pm" aria-hidden="true">+</span></button><div class="ans" id="f{i}" role="region" aria-labelledby="fq{i}"><div><p>{_mdl(e(a))}</p></div></div></div>' for i, (q, a) in enumerate(L['faq']))
     body = f"""{hero}
@@ -264,7 +265,7 @@ def location_page(L):
   <ul class="subs">{focus}</ul>
   <p class="dim" style="margin-top:36px;max-width:60ch">Industries we work with here: {e(L['industries'])}</p>
 </div></section>
-<section class="sec stone"><div class="wrap">
+{RULES}<section class="sec stone"><div class="wrap">
   <div class="row-head"><span class="lab">How it works</span><div><h2 class="mid" style="max-width:20ch">Working with us from {e('anywhere in the UAE' if L['city'] == 'UAE' else L['city'])}</h2>
   <ol class="subs how-steps"><li><h3>1. A call, then a plan</h3><p>We start online: your goals, your customers and what is working now. You get a written plan and a fixed quote within a few days.</p></li><li><h3>2. On location for shoots</h3><p>Shoots happen on location{'' if L['city'] == 'UAE' else ' in ' + e(L['city'])}. Meetings run online or at our Dubai office, so nothing waits on travel.</p></li><li><h3>3. One report a month</h3><p>Leads, cost per lead, rankings and what changes next month, in plain language, with one person to call.</p></li></ol>
   <p class="dim" style="margin-top:30px">Areas we cover{'' if L['city'] == 'UAE' else ' in and around ' + e(L['city'])}: {e(', '.join(LOC_AREAS.get(L["slug"], [])))}.</p></div></div>
