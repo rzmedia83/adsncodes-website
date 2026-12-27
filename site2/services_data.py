@@ -319,7 +319,7 @@ SERVICES.insert(1, dict(
   faq=[('How many posts a month do you make?', 'There is no fixed number. We plan from your goal and what keeps the right people engaged, then adjust as the results come in. For most brands that lands between 12 and 20 posts a month, including reels and stories.'),
        ('Do you shoot the content or do we send it?', 'Both work. We can shoot in Dubai on a monthly shoot day, use what your team sends, or mix the two.'),
        ('Can you handle Arabic content?', 'Yes. Captions and replies can be in English, Arabic or both, written for a UAE audience rather than translated word for word.'),
-       ('Do you manage social media in Abu Dhabi too?', 'Yes. We plan and shoot content for Abu Dhabi and Al Ain brands as well, with ads aimed at each area. See [social media in Abu Dhabi](social-media-agency-abu-dhabi.html).'),
+       ('Do you manage social media in Abu Dhabi too?', 'Yes. We plan and shoot content for Abu Dhabi and Al Ain brands as well, with ads aimed at each area. See [our work in Abu Dhabi](digital-marketing-agency-abu-dhabi.html).'),
        ('Is social media the same as digital marketing?', 'Social media is one part of it. Digital marketing also covers search ads, SEO, landing pages and tracking. Many clients start with social and add the rest later.')],
   related=['instagram-marketing-agency-dubai', 'influencer-marketing-dubai', 'content-creation-dubai'],
 ))
@@ -440,7 +440,7 @@ SERVICES.append(dict(
   faq=[("How much should we spend on Google Ads in Dubai?","It depends on your industry and how competitive the searches are. Many service businesses start with AED 3,000 to 5,000 a month in ad spend and scale once the cost per lead is proven. The ad budget is paid to Google directly, so you always see exactly what was spent."),
        ("Are you a search engine marketing agency?","Yes. Search engine marketing (SEM) is paid search: Google Search ads, Performance Max and YouTube ads, managed for clicks that turn into calls, WhatsApp chats and bookings. For the free side of search, we also run [SEO](seo-agency-dubai.html), and the two work best planned together."),
        ("How quickly do Google Ads bring leads?","Search ads can bring enquiries in the first week. The first month is about learning which keywords, areas and ads convert, then budget moves toward them."),
-       ("Do you manage PPC in Abu Dhabi as well?","Yes. We run [PPC in Abu Dhabi](ppc-agency-abu-dhabi.html) and Al Ain separately from Dubai, with their own keywords, ads and budgets, because search behaviour and costs differ between the emirates."),
+       ("Do you manage PPC in Abu Dhabi as well?","Yes. We run [PPC in Abu Dhabi](digital-marketing-agency-abu-dhabi.html) and Al Ain separately from Dubai, with their own keywords, ads and budgets, because search behaviour and costs differ between the emirates."),
        ("Should we run Google Ads or Meta ads?","Google Ads catches people already searching for what you sell, Meta ads create demand from people who were not looking yet. Most UAE businesses get the best results from both, planned together."),
        ("Do we own the Google Ads account?","Yes. The account is in your name and stays yours. We work inside it with access you can remove at any time."),
        ("Can you fix a Google Ads account that is wasting money?","Yes. We start with an audit of search terms, tracking and structure, which usually shows where budget is leaking, then rebuild what needs it.")],
@@ -474,7 +474,7 @@ SERVICES.append(dict(
        ("Do you guarantee a number of leads?","No honest agency can guarantee numbers before testing your market. We guarantee the setup, the tracking and fast optimisation, and we show you cost per lead from the first week."),
        ("How quickly will we get leads?","Most campaigns bring their first enquiries in the first week. The first month is about finding which audiences, offers and pages bring the best quality."),
        ("What happens after a lead comes in?","That is where most businesses lose money. We can connect our WhatsApp AI agent so every lead gets an instant reply, is qualified and is booked or passed to your team with the full details."),
-       ("Do you run lead generation in Abu Dhabi and Sharjah?","Yes. Each emirate gets its own campaigns, budget and creative, because buyers and costs differ. Abu Dhabi campaigns often lean on Arabic ads and [Google search](ppc-agency-abu-dhabi.html), while Sharjah responds well to family focused offers and WhatsApp ordering."),
+       ("Do you run lead generation in Abu Dhabi and Sharjah?","Yes. Each emirate gets its own campaigns, budget and creative, because buyers and costs differ. Abu Dhabi campaigns often lean on Arabic ads and [Google search](digital-marketing-agency-abu-dhabi.html), while Sharjah responds well to family focused offers and WhatsApp ordering."),
        ("Do you do B2B lead generation in the UAE?","Yes. For B2B we use LinkedIn, Google Search and content campaigns aimed at decision makers, with lead forms and follow up built for longer sales cycles.")],
   related=['ppc-google-ads-agency-dubai','digital-marketing-dubai','whatsapp-ai-agent-uae'],
 ))
@@ -511,8 +511,7 @@ SERVICES.append(dict(
   related=['seo-agency-dubai','content-creation-dubai','web-development-dubai'],
 ))
 
-from city_services import CITY_SERVICES
-SERVICES.extend(CITY_SERVICES)
+# City service pages for Abu Dhabi and Sharjah were merged into their city pages on 27 Dec 2026 (see merged_pages.py)
 from extra_services import EXTRA_SERVICES
 SERVICES.extend(EXTRA_SERVICES)
 # Scheduled pages: 'publish' is a Dubai date; until then the page is not built, linked or listed.

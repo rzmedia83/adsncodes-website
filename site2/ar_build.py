@@ -40,10 +40,6 @@ AR_NAV = """<div class="cur" aria-hidden="true"></div>
 <div class="drawer" id="drawer" aria-hidden="true">
   <a href="ar/">الرئيسية</a>
   <a href="ar/abu-dhabi.html">أبوظبي</a>
-  <a href="ar/ppc-abu-dhabi.html">إعلانات جوجل</a>
-  <a href="ar/seo-abu-dhabi.html">تحسين محركات البحث</a>
-  <a href="ar/web-design-abu-dhabi.html">تصميم المواقع</a>
-  <a href="ar/app-development-abu-dhabi.html">تطوير التطبيقات</a>
   <a href="{EN}" lang="en">English</a>
   <div class="d-c">
     <span>للمشاريع <a href="mailto:bd@adsncodes.com">bd@adsncodes.com</a></span>
@@ -66,7 +62,7 @@ AR_FOOT = """<footer class="foot">
       <div><p class="fh">اتصال أو واتساب</p><span class="v"><a href="tel:+971565440310" dir="ltr">+971 56 544 0310</a></span><span class="sub"><a href="https://wa.me/971565440310">واتساب</a><a href="tel:+971565440310">اتصال</a></span></div>
       <div><p class="fh">دبي</p><span class="v">بي هايف، الطابق الثالث، برج برجمان للأعمال</span><span class="sub">دبي، الإمارات<a href="https://www.google.com/maps/search/?api=1&amp;query=Ads+n%27+Codes+BurJuman+Dubai&amp;query_place_id=ChIJL8srqlxzh2kRtCTl_DkPRDY">الاتجاهات</a></span></div>
     </div>
-    <nav class="fareas" aria-label="صفحات أبوظبي"><span>أبوظبي</span><a href="ar/abu-dhabi.html">وكالة تسويق في أبوظبي</a><a href="ar/ppc-abu-dhabi.html">إعلانات جوجل</a><a href="ar/seo-abu-dhabi.html">تحسين محركات البحث</a><a href="ar/web-design-abu-dhabi.html">تصميم المواقع</a><a href="ar/app-development-abu-dhabi.html">تطوير التطبيقات</a></nav>
+    <nav class="fareas" aria-label="مناطق عملنا"><span>المناطق</span><a href="ar/abu-dhabi.html">أبوظبي</a></nav>
     <div class="giant"><img src="assets/logo-white-lg.png" alt="" width="1400" height="823" loading="lazy"></div>
     <div class="foot-bar">
       <span>© Ads n' Codes FZE LLC. شركة تسويق وتقنية في دبي، نخدم أبوظبي والشارقة وعجمان وجميع إمارات الدولة.</span>
@@ -256,7 +252,7 @@ def ar_abu_dhabi():
              ('ar/seo-abu-dhabi.html','assets/img/ad-corniche.webp','تحسين محركات البحث','SEO محلي وصفحات عربية وملف جوجل التجاري.'),
              ('ar/web-design-abu-dhabi.html','assets/img/ad-louvre.webp','تصميم المواقع','مواقع شركات ومتاجر ثنائية اللغة وسريعة.'),
              ('ar/app-development-abu-dhabi.html','assets/img/ad-marina.webp','تطوير التطبيقات','تطبيقات آيفون وأندرويد وأنظمة أعمال.')]
-    groups = ''.join(f'<a class="group" href="{u}"><div class="media"><img src="{i.replace(".webp", "-p.webp")}" alt="" loading="lazy" style="object-position:center 40%"></div><h2>{_ae(t)}</h2><p>{_ae(d)}</p></a>' for u, i, t, d in cards)
+    groups = ''.join(f'<div class="group"><div class="media"><img src="{i.replace(".webp", "-p.webp")}" alt="" loading="lazy" style="object-position:center 40%"></div><h2>{_ae(t)}</h2><p>{_ae(d)}</p></div>' for u, i, t, d in cards)
     faq = [("هل لديكم مكتب في أبوظبي؟","مكتبنا في دبي في بي هايف، برجمان. تتم الاجتماعات والتقارير عبر الإنترنت، ونأتي إليك في أبوظبي للتصوير."),
            ("هل تعملون كوكالة إعلانات أم وكالة تسويق رقمي؟","الاثنان معاً. نخطط الحملات وننتج المحتوى من تصوير وفيديو وتصاميم، وندير الإعلانات على ميتا وجوجل وتيك توك، ونبني المواقع وأنظمة واتساب التي تحوّل الاهتمام إلى عملاء."),
            ("هل تديرون حملات للعملاء المحتملين في أبوظبي؟","نعم. ندير حملات ميتا وجوجل موجهة لأبوظبي والعين، مع صفحات هبوط ومتابعة فورية على واتساب."),
@@ -337,7 +333,7 @@ def ar_home():
 </div></section>
 <section class="sec light"><div class="wrap">
   <div class="row-head"><span class="lab">أبوظبي</span><div><h2 class="mid" style="max-width:20ch">نعمل في أبوظبي أيضاً</h2><p class="lede dim" style="margin-top:20px">حملات ومحتوى ومواقع مصممة لعملاء العاصمة والعين.</p>
-  <nav class="related" aria-label="أبوظبي" style="margin-top:28px"><a href="ar/abu-dhabi.html">وكالة تسويق في أبوظبي</a><a href="ar/ppc-abu-dhabi.html">إعلانات جوجل</a><a href="ar/seo-abu-dhabi.html">تحسين محركات البحث</a><a href="ar/web-design-abu-dhabi.html">تصميم المواقع</a><a href="ar/app-development-abu-dhabi.html">تطوير التطبيقات</a></nav></div></div>
+  <nav class="related" aria-label="أبوظبي" style="margin-top:28px"><a href="ar/abu-dhabi.html">وكالة تسويق في أبوظبي</a></nav></div></div>
 </div></section>
 <section class="sec stone"><div class="wrap">
   <div class="row-head"><span class="lab">العمل معنا</span><h2 class="big" style="max-width:15ch">ما يمكنك الاعتماد عليه</h2></div>
@@ -351,7 +347,8 @@ def ar_home():
                    "وكالة تسويق رقمي وتقنية في دبي: إدارة التواصل الاجتماعي، وإعلانات ميتا وجوجل، وتحسين محركات البحث، والهوية التجارية، والتصوير، والمواقع، ووكلاء واتساب بالذكاء الاصطناعي.",
                    'ما الذي يبطئ نمو شركتك؟ لنتحدث.', body, [site, faq_ld(faq)])
 
-AR_BUILT = [ar_home(), ar_abu_dhabi()] + [ar_service(s) for s in AR_SVC]
+# The four Arabic Abu Dhabi service pages were merged into ar/abu-dhabi on 27 Dec 2026 (see merged_pages.py)
+AR_BUILT = [ar_home(), ar_abu_dhabi()]
 
 # hreflang from the English pages to their Arabic versions
 if AR_LIVE:

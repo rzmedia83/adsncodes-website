@@ -467,7 +467,7 @@ ARTICLES.insert(0, dict(slug='best-seo-agencies-dubai', date='2026-11-05', read=
    ('h2',"Ads n' Codes"),
    ('p',"Best for small and growing UAE businesses that want local SEO, Google Ads and a website that converts, handled by one team."),
    ('ul',["Based at B Hive, BurJuman Business Tower in Dubai, founded in 2024.",
-          "Focuses on [local SEO](seo-agency-dubai.html) and Google Business Profile for businesses that sell in specific emirates and areas, including [Abu Dhabi](seo-agency-abu-dhabi.html).",
+          "Focuses on [local SEO](seo-agency-dubai.html) and Google Business Profile for businesses that sell in specific emirates and areas, including [Abu Dhabi](digital-marketing-agency-abu-dhabi.html).",
           "Builds area and service pages in English and Arabic, fixes technical issues and runs [Google Ads](ppc-google-ads-agency-dubai.html) alongside SEO, so you get enquiries while rankings build.",
           "Reports calls, WhatsApp chats and enquiries from search, not just rankings.",
           "A newer and smaller team than the others on this list, which suits businesses that want direct contact with the person doing the work."]),
@@ -488,7 +488,7 @@ ARTICLES.insert(0, dict(slug='best-seo-agencies-dubai', date='2026-11-05', read=
            ('Campaign Middle East: Chain Reaction wins big at the MENA Search Awards 2019','https://campaignme.com/chain-reaction-wins-big-at-the-mena-search-awards-2019/'),
            ('Prism Digital: SEO services in Dubai','https://www.prism-me.com/our-services/best-seo-company-in-dubai/'),
            ('Real Estate Club Dubai: Traffic Digital listing','https://realestateclubdubai.com/business-directory/real-estate-marketing-agencies/traffic-digital')],
-  related=['seo-agency-dubai','seo-agency-abu-dhabi','ppc-google-ads-agency-dubai'],
+  related=['seo-agency-dubai','local-seo-dubai','ppc-google-ads-agency-dubai'],
 ))
 
 ARTICLES.insert(0, dict(slug='real-estate-lead-generation-dubai', date='2026-11-05', read='7 min',
@@ -581,7 +581,7 @@ ARTICLES.insert(0, dict(slug='how-long-does-seo-take-dubai', date='2026-11-05', 
        ("Is Google Business Profile part of SEO?", "Yes. For local searches and Google Maps, a complete profile with steady genuine reviews is one of the strongest signals.")],
   sources=[("Google Search Central: Do you need an SEO?","https://developers.google.com/search/docs/fundamentals/do-i-need-seo"),
            ("Search Engine Roundtable: Google says give SEOs 4 to 12 months","https://www.seroundtable.com/google-give-seos-4-12-months-23419.html")],
-  related=['seo-agency-dubai','seo-agency-abu-dhabi','ppc-google-ads-agency-dubai'],
+  related=['seo-agency-dubai','local-seo-dubai','ppc-google-ads-agency-dubai'],
   author='Razal Mohammed',
 ))
 
@@ -1688,7 +1688,7 @@ ARTICLES.insert(0, dict(slug='ppc-management-abu-dhabi', date='2026-12-01', publ
           "Do you write Arabic ads in house, and who checks them?",
           "Which location setting will you use, and why?",
           "What will you change in the first 30 days, and what will we see in the first report?"]),
-   ('p',"If you want an account review or a plan for your Abu Dhabi campaigns, see our [PPC management in Abu Dhabi](ppc-agency-abu-dhabi.html) service, our wider [Google Ads management in Dubai](ppc-google-ads-agency-dubai.html) team, or [book a call](contact.html)."),
+   ('p',"If you want an account review or a plan for your Abu Dhabi campaigns, see how we run [marketing in Abu Dhabi](digital-marketing-agency-abu-dhabi.html), our wider [Google Ads management in Dubai](ppc-google-ads-agency-dubai.html) team, or [book a call](contact.html)."),
   ],
   faq=[("What does PPC management include each month?","It usually includes search term reviews and negative keywords, budget and bid checks, new ad tests, conversion tracking checks, landing page suggestions, a performance report and a plan for the next month. Setup work such as account structure and tracking is normally done at the start."),
        ("Should Abu Dhabi campaigns use Presence or Presence or interest location targeting?","For local services that need a visit or local delivery, Presence is usually better, because it reaches people who are in or regularly in your target area. Presence or interest, the Google Ads default, can suit tourism, hotels and property sold to overseas buyers."),
@@ -1701,7 +1701,7 @@ ARTICLES.insert(0, dict(slug='ppc-management-abu-dhabi', date='2026-12-01', publ
            ("Google Ads Help: About enhanced conversions for leads","https://support.google.com/google-ads/answer/15713840?hl=en"),
            ("Google Ads Help: About the search terms report in Performance Max","https://support.google.com/google-ads/answer/16327396"),
            ("Al Tamimi & Company: Media law and advertising standards in the UAE","https://www.tamimi.com/law-update-articles/media-law-and-advertising-standards-in-the-uae-key-rules-and-restrictions/")],
-  related=['ppc-agency-abu-dhabi','ppc-google-ads-agency-dubai','digital-marketing-agency-abu-dhabi']))
+  related=['ppc-google-ads-agency-dubai','digital-marketing-agency-abu-dhabi','lead-generation-agency-dubai']))
 
 ARTICLES.insert(0, dict(slug='instagram-ads-abu-dhabi', date='2026-12-03', publish='2026-12-03', read='7 min',
   kicker='Social ads',
@@ -1754,7 +1754,7 @@ ARTICLES.insert(0, dict(slug='instagram-ads-abu-dhabi', date='2026-12-03', publi
           "Week two: launch two or three creative ideas, each with a few versions, in English and Arabic.",
           "Week three: pause the weakest ads, move budget to the ads and areas bringing real leads, and add retargeting.",
           "Week four: review lead quality with your team and plan new creative for the next month."]),
-   ('p',"If you want help planning or running your campaigns, see our [social media agency in Abu Dhabi](social-media-agency-abu-dhabi.html), our [Instagram marketing](instagram-marketing-agency-dubai.html) team, or our [Meta ads management](facebook-meta-ads-agency-dubai.html) service, or [book a call](contact.html)."),
+   ('p',"If you want help planning or running your campaigns, see how we run [marketing in Abu Dhabi](digital-marketing-agency-abu-dhabi.html), our [Instagram marketing](instagram-marketing-agency-dubai.html) team, or our [Meta ads management](facebook-meta-ads-agency-dubai.html) service, or [book a call](contact.html)."),
   ],
   faq=[("Can I target only Abu Dhabi with Instagram ads?","Yes. In Meta Ads Manager you can target the Emirate of Abu Dhabi, a city such as Al Ain, or a pin with a radius from 1 to 80 kilometres, and exclude areas you do not serve. Meta now generally reaches people living in or recently in the location, so visitors may also see the ads."),
        ("Should I boost posts or use Ads Manager?","Boosting is fine for a quick test, but Ads Manager gives you control over objectives, locations, audiences, placements and tracking. For lead or sales campaigns in Abu Dhabi, Ads Manager is usually the better choice."),
@@ -1768,7 +1768,7 @@ ARTICLES.insert(0, dict(slug='instagram-ads-abu-dhabi', date='2026-12-03', publi
            ("Search Engine Land: New update to Meta Ads location targeting","https://searchengineland.com/new-update-to-meta-ads-location-targeting-404124"),
            ("Jon Loomer Digital: Auction (glossary)","https://www.jonloomer.com/glossary/auction/"),
            ("The National: UAE launches advertiser permit for social media users and influencers","https://www.thenationalnews.com/news/uae/2025/07/30/uae-social-media-advertiser-permit")],
-  related=['social-media-agency-abu-dhabi','instagram-marketing-agency-dubai','facebook-meta-ads-agency-dubai']))
+  related=['digital-marketing-agency-abu-dhabi','instagram-marketing-agency-dubai','facebook-meta-ads-agency-dubai']))
 
 # Dec 5: original data piece (clinic study approved by Razal 24 Nov; public information only, no clinics named).
 ARTICLES.insert(0, dict(slug='dubai-clinic-websites-study-2026', date='2026-12-05', publish='2026-12-05', read='7 min',

@@ -97,6 +97,7 @@ BYSLUG['whatsapp-ai-agent-uae'] = dict(short='WhatsApp AI agents')
 from industries_data import INDUSTRIES as _IND
 seo_boost.apply(_IND)
 for _x in _IND: BYSLUG[_x['slug']] = dict(short=_x['short'])
+for _x in LOCATIONS: BYSLUG.setdefault(_x['slug'], dict(short=_x['short']))
 # drop links to pages that are scheduled but not live yet
 for _x in list(SERVICES) + list(_IND):
     if 'related' in _x: _x['related'] = [r for r in _x['related'] if r in BYSLUG]
@@ -247,6 +248,8 @@ def location_page(L):
     local = [x for x in SERVICES if x.get('city') == L['city']]
     localnav = (f'<div class="row-head" style="margin:0 0 56px"><span class="lab">In {e(L["city"])}</span><div><h2 class="mid" style="max-width:22ch">Specialist services for {e(L["city"])}</h2><nav class="related" aria-label="{e(L["city"])} services" style="margin-top:28px">' + ''.join(f'<a href="{x["slug"]}.html">{e(x["short"])}</a>' for x in local) + '</nav></div></div>') if local else ''
     RULES = (f'<section class="sec light" style="padding-top:0"><div class="wrap"><div class="row-head"><span class="lab">Local rules</span><div><h2 class="mid" style="max-width:22ch">{e(L["rules_h"])}</h2><ul class="subs" style="margin-top:28px">' + ''.join(f'<li><h3>{e(a)}</h3><p>{_mdl(e(b))}</p></li>' for a, b in L['rules']) + '</ul></div></div></div></section>\n') if L.get('rules') else ''
+    SVCS = (f'<section class="sec light" id="services" style="padding-top:0"><div class="wrap"><div class="row-head"><span class="lab">{e(L.get("svc_lab", "In detail"))}</span><div><h2 class="mid" style="max-width:22ch">{e(L["svc_h"])}</h2><ul class="subs" style="margin-top:28px">' + ''.join(f'<li><h3>{e(a)}</h3><p>{_mdl(e(b))}</p></li>' for a, b in L['svc']) + '</ul></div></div></div></section>\n') if L.get('svc') else ''
+    RULES = SVCS + RULES
     others = ''.join(f'<a href="{o["slug"]}.html">{e(o["city"] if o["city"] != "UAE" else "All of the UAE")}</a>' for o in LOCATIONS if o['slug'] != L['slug'])
     faq = ''.join(f'<div class="qa"><button type="button" aria-expanded="{"true" if i == 0 else "false"}" aria-controls="f{i}" id="fq{i}">{e(q)}<span class="pm" aria-hidden="true">+</span></button><div class="ans" id="f{i}" role="region" aria-labelledby="fq{i}"><div><p>{_mdl(e(a))}</p></div></div></div>' for i, (q, a) in enumerate(L['faq']))
     body = f"""{hero}
@@ -371,3 +374,19 @@ for _slug, _new in DESC_FIX.items():
     _m = re.search(r'<meta name="description" content="([^"]*)"', _t)
     if _m and _m.group(1) != H.escape(_new):
         _f.write_text(_t.replace(_m.group(1), H.escape(_new)), encoding='utf-8')
+
+# 27 Dec 2026: merged city pages. Delete their old builds, point every internal link at the page
+# that now holds the content, and drop them from llms.txt. server/.htaccess sends visitors on with a 301.
+from merged_pages import MERGED, AR_MERGED
+_ALL_M = dict(MERGED); _ALL_M.update(AR_MERGED)
+for _old in _ALL_M:
+    _fp = R / (_old + '.html')
+    if _fp.exists(): _fp.unlink()
+_html = list(R.glob('*.html')) + list((R / 'ar').glob('*.html'))
+for _f in _html:
+    _t = _f.read_text(encoding='utf-8'); _n = _t
+    for _old, _new in _ALL_M.items():
+        _n = _n.replace(f'href="{_old}.html"', f'href="{_new}.html"').replace(f'href="{DOMAIN}{_old}.html"', f'href="{DOMAIN}{_new}.html"')
+    if _n != _t: _f.write_text(_n, encoding='utf-8')
+_lp = R / 'llms.txt'
+_lp.write_text('\n'.join(l for l in _lp.read_text().split('\n') if not any(f'/{o}.html' in l for o in _ALL_M)))

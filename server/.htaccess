@@ -46,6 +46,12 @@ RewriteRule ^services/traditional-offline-marketing/?$ /marketing-agency-uae.htm
 RewriteRule ^services/tech-solution/?$ /web-development-dubai.html [R=301,L]
 RewriteRule ^services/digital-marketing/?$ /digital-marketing-dubai.html [R=301,L]
 RewriteRule ^services(-dark)?(/.*)?$ /services.html [R=301,L]
+# 27 Dec 2026: city pages merged (doorway risk, no local proof). Old URLs go to the page that holds the content.
+RewriteRule ^(ppc-agency|seo-agency|social-media-agency|web-design|app-development)-abu-dhabi\.html$ /digital-marketing-agency-abu-dhabi.html [R=301,L]
+RewriteRule ^whatsapp-ai-agent-clinics-abu-dhabi\.html$ /healthcare-marketing-agency-abu-dhabi.html [R=301,L]
+RewriteRule ^web-design-sharjah\.html$ /digital-marketing-agency-sharjah.html [R=301,L]
+RewriteRule ^digital-marketing-agency-(ajman|ras-al-khaimah)\.html$ /marketing-agency-uae.html [R=301,L]
+RewriteRule ^ar/(ppc|seo|web-design|app-development)-abu-dhabi\.html$ /ar/abu-dhabi.html [R=301,L]
 RewriteRule ^index\.html$ / [R=301,L]
 RewriteRule ^(about|contact|work|services|insights|industries)/?$ /$1.html [R=301,L]
 
