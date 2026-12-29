@@ -13,7 +13,7 @@ Rules: CLAUDE.md content rules, facts researched and cited in `sources`, no pric
 - [x] 2026-12-19 insights-google-ads-for-clinics-dubai (Thu 17 Dec run lost to the usage limit, published as catch up): Google Ads for clinics in Dubai: what works within the rules. Money page: healthcare-marketing-agency-dubai; link insights-clinic-advertising-rules-uae.
 - [x] 2026-12-22 insights-google-reviews-for-clinics-dubai: How clinics in Dubai can get more Google reviews (within the rules). Money page: healthcare-marketing-agency-dubai.
 - [x] 2026-12-24 insights-workflow-automation-small-business-uae: Workflow automation for small businesses in the UAE: where to start. Query "workflow agency" pos 5 to 7. Money page: workflow-automation-dubai.
-- [ ] Advertising photography in Dubai: briefing a commercial shoot. Queries "advertising photographer", "photography commercial" pos 15 to 26. Money page: photography-dubai.
+- [x] 2026-12-29 insights-advertising-photography-dubai-shoot-brief: Advertising photography in Dubai: briefing a commercial shoot. Queries "advertising photographer", "photography commercial" pos 15 to 26. Money page: photography-dubai.
 
 ## Done
 - 2026-12-28: Weekly indexing check (built-in browser, evening). 134 indexed, 28 not indexed (10 of those are the merged city pages now showing as redirects, which is expected). Crawled not indexed real pages: insights-google-reviews-for-clinics-dubai and insights-workflow-automation-small-business-uae (new, requested 26 Dec; recheck 4 Jan). Recrawl requested for the 4 kept city pages: digital-marketing-agency-abu-dhabi, healthcare-marketing-agency-abu-dhabi, digital-marketing-agency-sharjah, marketing-agency-uae. Next check Mon 4 Jan 12:40.
