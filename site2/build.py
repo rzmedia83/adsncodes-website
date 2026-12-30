@@ -182,6 +182,7 @@ def service_page(s):
     rel = ''.join(f'<a href="{r}.html">{e(BYSLUG[r]["short"])}</a>' for r in s['related'])
     READS = ''.join(f'<a href="insights-{k}.html">{e(t)}</a>' for k, t in READS_MAP.get(s['slug'], []))
     READS = f'<div class="row-head" style="margin:28px 0 0"><span class="lab">Further reading</span><nav class="related" aria-label="Further reading">{READS}</nav></div>' if READS else ''
+    SRULES = (f'<section class="sec light" style="padding-top:0"><div class="wrap"><div class="row-head"><span class="lab">Local rules</span><div><h2 class="mid" style="max-width:22ch">{e(s["rules_h"])}</h2><ul class="subs" style="margin-top:28px">' + ''.join(f'<li><h3>{e(a)}</h3><p>{_mdl(e(b))}</p></li>' for a, b in s['rules']) + '</ul></div></div></div></section>\n') if s.get('rules') else ''
     body = f'''<section class="phero photo">
   {media}<div class="veil" aria-hidden="true" style="background:linear-gradient(90deg,rgba(65,64,66,.9),rgba(65,64,66,.45) 60%,rgba(65,64,66,.2)),linear-gradient(180deg,rgba(65,64,66,0) 55%,#414042)"></div>
   <div class="wrap">
@@ -198,7 +199,7 @@ def service_page(s):
   <div class="row-head"><span class="lab">What's included</span><h2 class="big" style="max-width:16ch">{e(s.get('subs_h', s['short'] + ' services'))}</h2></div>
   <ul class="subs">{subs}</ul>
 </div></section>
-<section class="sec stone"><div class="wrap">
+{SRULES}<section class="sec stone"><div class="wrap">
   <div class="row-head"><span class="lab">Work</span><h2 class="mid">{"Related work" if allreal else "Our work, and what it looks like"}</h2></div>
   <div class="strip">{strip}</div>{note}
   <p style="margin-top:36px"><a class="tlink" href="work.html" style="color:var(--ink)">See all work {ARROW}</a></p>
